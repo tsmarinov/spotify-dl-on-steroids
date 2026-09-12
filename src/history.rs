@@ -68,5 +68,5 @@ impl PlaylistHistory {
 }
 
 fn to_uri_string(uri: &SpotifyUri) -> Option<String> {
-    uri.to_uri().ok()
+    Some(uri.to_uri())
 }
